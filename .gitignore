@@ -1,0 +1,24 @@
+# Competition data (Kaggle rules: do not redistribute)
+data/
+*.zip
+*.csv
+# ...except the fixed validation ids (ids only, no problem text or answers)
+!splits/*.csv
+
+# Secrets
+kaggle.json
+access_token
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model weights and outputs
+outputs/
+checkpoints/
+*.safetensors
+*.bin
